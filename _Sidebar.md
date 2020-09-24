@@ -1,7 +1,6 @@
 ## Anisa
-* [Domain Research](https://github.com/eco-co/DECO3500-Eco-co/wiki/Anisa:-Domain-Research)
-* [User Discovery ](https://github.com/eco-co/DECO3500-Eco-co/wiki/Anisa:-User-Discovery-Research)
-* [Concept Designs](https://github.com/eco-co/DECO3500-Eco-co/wiki/Anisa:-Concept-Designs)
+* [Research](https://github.com/eco-co/DECO3500-Eco-co/wiki/Anisa:-Research)
+* [Concept](https://github.com/eco-co/DECO3500-Eco-co/wiki/Anisa:-Concept)
 * [Low-fidelity Prototype](https://github.com/eco-co/DECO3500-Eco-co/wiki/Anisa:-Low-fidelity-Prototype)
 ## Landy
 
