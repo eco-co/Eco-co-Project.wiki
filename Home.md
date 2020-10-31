@@ -9,7 +9,6 @@ Eco-co is exploring the unsustainable waste-related practices of young people wi
 
 In addressing the problem of household waste, the waste hierarchy, which presents waste management approaches through the product life cycle, was considered as a guide in the selection and development of the design strategies to reduce and manage waste meaningfully. There is no single approach to solve this problem, an integrated life-cycle approach to waste management is essential.
 
-
 Within this domain, there are a range of problems that people experience including issues around food waste, waste sorting and disposal.
 The subdomains that will be explored by group member’s in this project include:
 * Preventing food waste through efficient preparation and meal planning 
@@ -20,6 +19,8 @@ The subdomains that will be explored by group member’s in this project include
 Therefore, looking at these aspects of the domain, they each address a stage in the waste hierarchy and product life cycle and together provide an integrated waste management strategy for the consumer. 
 Eco-co will focus on young consumers as the primary stakeholder group and develop strategies that look at different facets of the problem from a stakeholder lens. 
 
-## Individual Member Links:
+## Individual Member Github Links:
 
 **Shao:** https://github.com/shao16/deco7350-Shao
+
+**Anisa:** https://github.com/anisa9/foodwaste-project
