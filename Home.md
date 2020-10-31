@@ -20,4 +20,6 @@ The subdomains that will be explored by group member’s in this project include
 Therefore, looking at these aspects of the domain, they each address a stage in the waste hierarchy and product life cycle and together provide an integrated waste management strategy for the consumer. 
 Eco-co will focus on young consumers as the primary stakeholder group and develop strategies that look at different facets of the problem from a stakeholder lens. 
 
+## Individual Member Links:
 
+**Shao:** https://github.com/shao16/deco7350-Shao
