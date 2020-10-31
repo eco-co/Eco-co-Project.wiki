@@ -1,1 +1,0 @@
-My documentation and prototype can be accessed here.
