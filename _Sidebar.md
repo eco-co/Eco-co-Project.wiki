@@ -1,5 +1,5 @@
 ## Anisa
-* [Documentation](https://github.com/eco-co/DECO3500-Eco-co/wiki/Anisa:-Research)
+* [Documentation](https://github.com/eco-co/Eco-co-Project/wiki/Anisa:-Documentation)
 
 ## Landy
 
